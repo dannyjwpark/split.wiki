@@ -1,8 +1,8 @@
-## MVP (Minimum Viable Product) List
+# MVP (Minimum Viable Product) List
 
 .split() is a clone of Splitwise, an interpersonal finance app that allows consumers to split expenses with friends. The app will have the following list of MVPs:
 
-* Friending
-* Bills
-* Transaction History
-* Comments
+## 'Friending'
+## 'Bills'
+## 'Transaction History'
+## 'Comments'
