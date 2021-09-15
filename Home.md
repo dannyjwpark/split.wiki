@@ -1,10 +1,10 @@
-# '.split() Design Documents'
+# .split() Design Documents
 
-* '[MVP List](https://github.com/dannyjwpark/split/wiki/MVP-List)'
+* [MVP List](https://github.com/dannyjwpark/split/wiki/MVP-List)
 
-* '[WireFrames]()'
+* [WireFrames]()
 
-* '[Sample State](https://github.com/dannyjwpark/split/wiki/Sample-State)'
+* [Sample State](https://github.com/dannyjwpark/split/wiki/Sample-State)
 
 * [Frontend Routes and Components](https://github.com/dannyjwpark/split/wiki/Frontend-Routes-and-Components)
 
