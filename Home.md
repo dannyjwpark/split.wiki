@@ -1,13 +1,13 @@
 # .split() Design Documents
 
-* [MVP List]()
+* [MVP List](https://github.com/dannyjwpark/split/wiki/MVP-List)
 
 * [WireFrames]()
 
-* [Sample State]()
+* [Sample State](https://github.com/dannyjwpark/split/wiki/Sample-State)
 
-* [Frontend Routes and Components]()
+* [Frontend Routes and Components](https://github.com/dannyjwpark/split/wiki/Frontend-Routes-and-Components)
 
-* [Backend Routes]()
+* [Backend Routes](https://github.com/dannyjwpark/split/wiki/Backend-Routes)
 
-* [Schema]()
+* [Schema](https://github.com/dannyjwpark/split/wiki/Schema)
