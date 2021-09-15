@@ -4,11 +4,9 @@
 
 * [WireFrames]()
 
-* [Component Hierarchy]()
-
 * [Sample State]()
 
-* [Frontend Routes]()
+* [Frontend Routes and Components]()
 
 * [Backend Routes]()
 
