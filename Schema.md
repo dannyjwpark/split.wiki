@@ -11,7 +11,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `` references ``
 + index on `email, unique: true`
 + index on `session_token, unique: true`
   
@@ -24,7 +23,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `` references ``
 + index on `user_id; belongs to user
 
 
@@ -38,7 +36,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `` references `` 
 + index on `commenter_id`; belongs to user
 + index on `bill_id`; belongs to bill
 
@@ -51,5 +48,4 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `` references `` 
 + index on `author_id`; belongs to user
