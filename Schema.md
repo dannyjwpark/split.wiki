@@ -4,13 +4,15 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `name`            | string    | not null                  |
+| `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
++ `` references ``
++ index on `email, unique: true`
 + index on `session_token, unique: true`
   
  
@@ -18,25 +20,36 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, foreign key, indexed |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `` references ``  
++ `` references ``
++ index on `user_id; belongs to user
+
 
 ## `comments`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `comment`         | string    | not null                       |
+| `commenter_id`    | string    | not null, indexed, foreign key |
+| `bill_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `` references `` 
++ index on `commenter_id`; belongs to user
++ index on `bill_id`; belongs to bill
+
 
 ## `bills`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, foriegn key, indexed |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `` references `` 
++ index on `author_id`; belongs to user
