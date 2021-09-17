@@ -19,6 +19,8 @@
 
 ### 6. 'Comments (_09/__/2021, n days_)'
 - Upon accessing the expense-split bill's details, users can view/add/edit/delete the comments.
-> Each comment can only be edited/deleted by its own user.
+
+***
+Each comment can only be edited/deleted by its own user.
 
 ### 7. 'Production README (_09/__/2021, n days_)'
