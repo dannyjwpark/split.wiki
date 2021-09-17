@@ -24,15 +24,18 @@
       },
 
     },
-    __: {
-      11: {
-        id: 11,
-        username: "__",       
+    comments: {
+      1: {
+        id: 1,
+        comment: "__",
+        commenter_id: ,
+        bill_id: 
       },
-      25: {
-        id: 25,
-        username: "__",
-        imgUrl: "https://.jpg"
+      2: {
+        id: 2,
+        comment: "__",
+        commenter_id: ,
+        bill_id: 
       }
     },
   },
