@@ -31,7 +31,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `comment`         | string    | not null                       |
-| `commenter_id`    | string    | not null, indexed, foreign key |
+| `commenter_id`    | integer   | not null, indexed, foreign key |
 | `bill_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -45,7 +45,9 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `author_id`       | integer   | not null, foriegn key, indexed |
+| `comment_id`      | integer   | foriegn key                    |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `author_id`; belongs to user
++ has_many: comments
