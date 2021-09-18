@@ -5,22 +5,22 @@
       1: {
         id: 1,
         name: "Danny",
-        email: danny@split.com,
+        email: "danny@split.com",
       },
       2: {
         id: 2,
         name: "Grace",
-        email: grace@split.com,
+        email: "grace@split.com",
       },
       3: {
         id: 3,
         name: "Haru",
-        email: haru@split.com,
+        email: "haru@split.com",
       },
       4: {
         id: 4,
         name: "Pepper",
-        email: pepper@split.com,
+        email: "pepper@split.com",
       },
 
     },
