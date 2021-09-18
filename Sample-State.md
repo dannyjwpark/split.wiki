@@ -39,13 +39,14 @@
       }
     },
   },
+  session: {
+    currentUser: 1}
   ui: {
     loading: true/false,
-    modal: true/false
+    modalOpen: true
   },
   errors: {
     login: ["Incorrect username/password combination"],
     __Form: ["__ body cannot be blank"],
   },
-  session: { : }
 }
