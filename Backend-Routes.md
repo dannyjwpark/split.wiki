@@ -7,8 +7,8 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id` 'returns a single user's information (bills, transactions, comments, friends) 
-+ `POST /api/isers` 'create a new user account'
++ `GET /api/users/:id` '- returns a single user's information (bills, transactions, comments, friends) 
++ `POST /api/isers` '- create a new user account'
 
 ### `session`
 +
