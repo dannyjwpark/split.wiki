@@ -7,26 +7,26 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id` '- returns a single user's information (bills, transactions, comments, friends) 
-+ `POST /api/isers` '- create a new user account'
++ `GET /api/` '- returns a single user's information (bills, transactions, comments, friends) 
++ `POST /api/` '- create a new user account'
 
 ### `session`
-+ `POST /` - 'user login'
-+ `DELETE /` - 'user logout'
++ `POST /api/` - 'user login'
++ `DELETE /api/` - 'user logout'
 
 ### `friends`
-+ `POST /` - 'add a new friend'
-+ `DELETE /` - 'deletes a friend'
++ `POST /api/` - 'add a new friend'
++ `DELETE /api/` - 'deletes a friend'
 
 ### `comments`
-+ `POST /` - 'creates a comment'
-+ `DELETE /` - 'deletes a comment'
++ `POST /api/` - 'creates a comment'
++ `DELETE /api/` - 'deletes a comment'
 
 ### `bills`
-+ `GET /` - 'return all bills'
-+ `GET /` - 'returns a specific bill's details'
-+ `POST /` - 'creates a bill'
-+ `PATCH /` - 'edits a bill'
-+ `DELETE /` - 'deletes a bill'
++ `GET /api/` - 'return all bills'
++ `GET /api/` - 'returns a specific bill's details'
++ `POST /api/` - 'creates a bill'
++ `PATCH /api/` - 'edits a bill'
++ `DELETE /api/` - 'deletes a bill'
 
 
