@@ -27,15 +27,15 @@
     comments: {
       1: {
         id: 1,
-        comment: "__",
-        commenter_id: ,
-        bill_id: 
+        comment: "Thanks for the early payment",
+        commenter_id: 1,
+        bill_id: 2 
       },
       2: {
         id: 2,
-        comment: "__",
-        commenter_id: ,
-        bill_id: 
+        comment: "You're welcome",
+        commenter_id: 2,
+        bill_id: 2 
  
       }
     },
