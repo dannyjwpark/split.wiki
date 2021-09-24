@@ -22,10 +22,18 @@
 ***
 
 ### 4. 'Bills (_09/27/2021, 3 days_)'
-
+- User can add a bill
+- Once clicking "Add a bill button", a pop-up form with the following features:
+> friend-name (can be chosen from dropdown list)
+> description (of a bill splitted)
+> amount 
+> payer of the bill
 ***
 
 ### 5. 'Transaction History (_09/30/2021, 3 days_)'
+- Users can see/access a history list of transactions.
+- Users can view the amount owed to each friend included in the transaction.
+ > Upon clicking another friend included in the transaction, the user can access the page with transaction details.
 
 ***
 
