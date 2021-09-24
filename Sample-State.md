@@ -28,34 +28,35 @@
       1: {
         id: 1,
         comment: "__",
-        commenter_id: ,
-        bill_id: 
+        commenterId: ,
+        billId: 
       },
       2: {
         id: 2,
         comment: "__",
-        commenter_id: ,
-        bill_id: 
+        commenterId: ,
+        billId: 
+ 
       }
     },
     bills: {
       1: {
         id: 1,
-        author_id: 1,
+        authorId: 1,
       },
       2: {
         id: 2,
-        author_id: 3,
+        authorId: 3,
       }
     },
     friends: {
       1: {
         id: 1,
-        user_id: 1,
+        userId: 1,
       },
       2: {
         id: 2,
-        user_id: 3,
+        userId: 3,
       }
     },
   },
