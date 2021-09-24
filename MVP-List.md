@@ -2,11 +2,11 @@
 
 ***
 
-### 1. 'Hosting on Heroku (_09/19/2021_)'
+### 1. 'Hosting on Heroku (_09/24/2021_)'
 
 ***
 
-### 2. 'User Authentication (_09/21/2021, 2 days_)'
+### 2. 'User Authentication (_09/20/2021, 2 days_)'
 - Users can sign up
 - Users can log in & logout
 - Users can log in with a demo-login
@@ -14,25 +14,25 @@
 
 ***
 
-### 3. 'Friending (_09/23/2021, n days_)'
+### 3. 'Friending (_09/25/2021, n days_)'
 - Users can see/access/manipulate a list of friends.
 - Users can add friends via submitting "Add User" form
 - Users can view the expense-split bills upon clicking a friend's name on the friend list.
 
 ***
 
-### 4. 'Bills (_09/__/2021, n days_)'
+### 4. 'Bills (_09/27/2021, 3 days_)'
 
 ***
 
-### 5. 'Transaction History (_09/__/2021, n days_)'
+### 5. 'Transaction History (_09/30/2021, 3 days_)'
 
 ***
 
-### 6. 'Comments (_09/__/2021, n days_)'
+### 6. 'Comments (_10/03/2021, 3 days_)'
 - Upon accessing the expense-split bill's details, users can view/add/edit/delete the comments.
 - Each comment can only be edited/deleted by its own user.
 
 ***
 
-### 7. 'Production README (_09/__/2021, n days_)'
+### 7. 'Production README (_10/4/2021, 1 day_)'
