@@ -2,9 +2,9 @@
 + `/`
   + `Splash`
 + `/login`
-  + `SessionForm`
+  + `LoginForm`
 + `/signup`
-  + `SessionForm`
+  + `SignupForm`
 + `/users/:userId`
   + `BillComponent`
   + `BillIndex`
@@ -12,6 +12,11 @@
   + `FriendComponent`
   + `FriendIndex`
     + `FriendIndexItem`
++ `/users/:userId/friends/:id`
+  + `FriendIndex`
+    + `FriendIndexItem`
+  + `BillIndex`
+    + `BillIndexItem`
 + `/bills/new`
   + `BillCreateForm`
 + `/bills/bills/:billId/edit`
