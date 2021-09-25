@@ -23,7 +23,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `user_id; belongs to user
++ index on `user_id`; belongs to user
 
 
 ## `comments`
