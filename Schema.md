@@ -44,7 +44,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `author_id`       | integer   | not null, foriegn key, indexed |
+| `author_id`       | integer   | not null, foreign key, indexed |
 | `comment_id`      | integer   | foriegn key                    |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
