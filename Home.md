@@ -1,6 +1,6 @@
 Following are the links to .split()'s wiki pages:
 
-[live-demo] (does not work yet)
+[live-demo](https://git.heroku.com/splitsplit.git)
 
 ## [MVP List](https://github.com/dannyjwpark/split/wiki/MVP-List)
 
