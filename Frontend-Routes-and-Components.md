@@ -18,6 +18,6 @@
   + `BillIndex`
     + `BillIndexItem`
 + `/bills/new`
-  + `BillCreateForm`
+  + `BillCreateForm`- "Add an expense" popup through modal component
 + `/bills/bills/:billId/edit`
   + `BillEditForm`
