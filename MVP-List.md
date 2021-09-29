@@ -6,7 +6,7 @@
 
 ***
 
-### 2. 'User Authentication (_09/20/2021, 2 days_)'
+### 2. 'User Authentication (_09/26/2021, 3 days_)'
 - Users can sign up
 - Users can log in & logout
 - Users can log in with a demo-login
@@ -14,14 +14,14 @@
 
 ***
 
-### 3. 'Friending (_09/25/2021, n days_)'
+### 3. 'Friending (_09/29/2021, 2 days_)'
 - Users can see/access/manipulate a list of friends.
 - Users can add friends via submitting "Add User" form
 - Users can view the expense-split bills upon clicking a friend's name on the friend list.
 
 ***
 
-### 4. 'Bills (_09/27/2021, 3 days_)'
+### 4. 'Bills (_10/01/2021, 2 days_)'
 - User can add a bill
 - Once clicking "Add a bill button", a pop-up form with the following features:
 > friend-name (can be chosen from dropdown list)
@@ -30,17 +30,17 @@
 > payer of the bill
 ***
 
-### 5. 'Transaction History (_09/30/2021, 3 days_)'
+### 5. 'Transaction History (_10/03/2021, 2 days_)'
 - Users can see/access a history list of transactions.
 - Users can view the amount owed to each friend included in the transaction.
  > Upon clicking another friend included in the transaction, the user can access the page with transaction details.
 
 ***
 
-### 6. 'Comments (_10/03/2021, 3 days_)'
+### 6. 'Comments (_10/05/2021, 2 days_)'
 - Upon accessing the expense-split bill's details, users can view/add/edit/delete the comments.
 - Each comment can only be edited/deleted by its own user.
 
 ***
 
-### 7. 'Production README (_10/4/2021, 1 day_)'
+### 7. 'Production README (_10/7/2021, 1 day_)'
